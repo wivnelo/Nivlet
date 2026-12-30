@@ -1,4 +1,10 @@
-# 当前验收：2.1.3 / Build 70
+# 当前验收：3.0.0 / Build 75
+
+源码与测试在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)，产品提交 `359cbef`。核心逻辑、设置页、更新检查、应用运行测试与隐私扫描通过，GitHub CI 通过。App 与 DMG 已签名、公证、附加票据并通过 Gatekeeper，仅 arm64。单台 Apple Silicon Mac（macOS 27.3）上，2.1.3 → 3.0.0 候选 Build 71 的应用内升级保留了设置、剪贴板历史和权限；Build 75 随后直接替换安装，设置、历史、权限、默认浏览器和登录项不变。
+
+未覆盖：2.1.3 直接在应用内升级到 Build 75、iPhone / iPad 真机接力、多显示器截图、其他设备与系统版本。
+
+## 历史验收：2.1.3 / Build 70
 
 65 项命令行回归本地与 CI 通过。37 组设置页 UI 测试在简中、繁中、英文、日文 × 浅色/深色，980 与 620 点宽各运行一遍，全部通过。自测版截图助手：`selftest-clicks` 报告外部拖动重新框选、工具栏空白点击后选区仍在，随后外部单击产生 `cancelled`；`selftest-codes` 渲染的二维码面板（网址与普通文本两条）在四语言 × 深浅色下逐张查看，按钮完整显示。
 

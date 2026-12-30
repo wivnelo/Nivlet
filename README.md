@@ -40,7 +40,7 @@
 | **System & input** | Network speed in the menu bar; CPU, memory, disk and addresses in its menu. Switch input sources per app. |
 | **And more** | Optional Keep Awake, four languages, light and dark appearance, JSON settings import and export. |
 
-Turn on only what you need. No coding and no separate Hammerspoon installation required.
+Turn on only what you need. No coding required.
 
 ## Get started
 
@@ -102,4 +102,4 @@ Rendered from the settings frontend with synthetic data. They illustrate the int
 
 ## License
 
-[MIT License](LICENSE). The embedded runtime is based on [Hammerspoon](https://github.com/Hammerspoon/hammerspoon); third-party components keep their own licenses — see [third-party notices](THIRD-PARTY-NOTICES.md).
+[MIT License](LICENSE). The app is native Swift, developed in [nivlet-swift](https://github.com/wivnelo/nivlet-swift); this repository holds the website, releases and the 2.x source, whose runtime is based on [Hammerspoon](https://github.com/Hammerspoon/hammerspoon). Third-party components keep their own licenses — see [third-party notices](THIRD-PARTY-NOTICES.md).

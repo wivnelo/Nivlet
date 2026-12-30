@@ -12,7 +12,7 @@
 
 1. 从 [GitHub Releases](https://github.com/wivnelo/Nivlet/releases/latest) 下载已发布的 DMG 或 ZIP；Intel 用户使用 [最后的 1.0.8 Build 55](https://github.com/wivnelo/Nivlet/releases/tag/v1.0.8)。不要运行多个副本。
 2. DMG 打开后将 Nivlet.app 拖入 Applications；ZIP 解压后将 App 放入 Applications。
-3. 从 Applications 打开，使用菜单栏 N 图标进入设置。无需另外安装 Hammerspoon。
+3. 从 Applications 打开，使用菜单栏 N 图标进入设置。
 4. 先按需要配置并保存；窗口管理、Option 直接粘贴和打开浏览器清除窗口需要辅助功能权限。
 5. 浏览器规则先保存，再在其他应用点击链接验证分流，再主动设置 Nivlet 为系统默认浏览器；未匹配时使用所选的实际浏览器。
 

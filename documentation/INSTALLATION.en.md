@@ -13,7 +13,7 @@ Release apps and DMGs are Developer ID signed, Apple notarized and stapled, with
 1. Download a published DMG or ZIP from [GitHub Releases](https://github.com/wivnelo/Nivlet/releases/latest). Intel users should use [1.0.8 Build 55](https://github.com/wivnelo/Nivlet/releases/tag/v1.0.8).
 2. Open the DMG and drag `Nivlet.app` to Applications, or extract the ZIP and move the app to Applications. Eject the DMG; use only the installed copy.
 3. Launch `/Applications/Nivlet.app`. A normal downloaded-app confirmation may appear.
-4. Open Settings from the N menu bar icon. Enable the tools you need, configure rules and, in 2.0.0, click Save All Settings to save every changed page. No separate Hammerspoon installation is needed.
+4. Open Settings from the N menu bar icon. Enable the tools you need, configure rules and, in 2.0.0, click Save All Settings to save every changed page.
 
 ### Unexpected system warnings
 

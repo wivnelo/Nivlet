@@ -2,6 +2,10 @@
 
 当前发行见 [BASELINE](../BASELINE.md) 与 [Latest Release](https://github.com/wivnelo/Nivlet/releases/latest)，macOS 13+、仅 Apple Silicon（arm64）。各版本的版本说明记录源码、范围、校验值和验证边界。历史 GitHub 版本及附件保留，1.0.8 / Build 55 是最后 Intel 版。
 
+## Swift 版（3.0.0 起）
+
+构建、签名、公证、打包和更新源生成使用 [nivlet-swift](https://github.com/wivnelo/nivlet-swift) 的 `scripts/package.py` 与 `scripts/update-feed.py`。Release 附件、版本说明和 `docs/appcast.xml` 仍发布在本仓库；先公开并回核附件，再更新 appcast。以下流程和命令用于 2.x，发布顺序与验收要求继续适用。
+
 ## 官方流程
 
 1. 在隔离目录固定源码、Runtime 与 Sparkle 2.10.0，递增 Build；不覆盖旧附件或未提交工作区。Git author/committer 使用指定 noreply 身份。
