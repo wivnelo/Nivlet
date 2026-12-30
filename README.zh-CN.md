@@ -40,7 +40,7 @@
 | **系统与输入法** | 菜单栏显示网速，菜单里查看 CPU、内存、磁盘与网络地址；按应用自动切换输入法。 |
 | **更多** | 可选保持唤醒、四种界面语言、深浅色外观，以及 JSON 配置导入导出。 |
 
-功能按需开启，无需编写代码，也无需另装 Hammerspoon。
+功能按需开启，无需编写代码。
 
 ## 开始使用
 
@@ -102,4 +102,4 @@ macOS 13.0 及以上，Apple Silicon。正式版均使用 Developer ID 签名并
 
 ## 许可证
 
-[MIT License](LICENSE)。内置运行时基于 [Hammerspoon](https://github.com/Hammerspoon/hammerspoon)；第三方组件保留各自许可证，见[第三方声明](THIRD-PARTY-NOTICES.md)。
+[MIT License](LICENSE)。App 用 Swift 原生编写，在 [nivlet-swift](https://github.com/wivnelo/nivlet-swift) 开发；本仓库存放官网、各版本下载和 2.x 源码，2.x 的运行时基于 [Hammerspoon](https://github.com/Hammerspoon/hammerspoon)。第三方组件保留各自许可证，见[第三方声明](THIRD-PARTY-NOTICES.md)。
