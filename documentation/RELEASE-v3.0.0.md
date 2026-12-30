@@ -44,3 +44,7 @@ Other Mac/macOS combinations, multi-display capture, Handoff from a real iPhone 
 ZIP: 1,298,160 bytes (2.1.3: 8,195,393); DMG: 1,928,808 bytes (2.1.3: 9,371,355).
 
 [Release](https://github.com/wivnelo/Nivlet/releases/tag/v3.0.0) · [Installation](INSTALLATION.en.md) · [使用指南](USAGE.md)
+
+Public verification: `v3.0.0` resolves to `33965e0c6dcf83c32a731487cac91693303f5280`. All three public attachments were downloaded anonymously and match the accepted artifacts byte for byte; the downloaded app passes strict signing, stapling and Gatekeeper checks, and the ZIP matches the update feed signature. `releases/latest` points to `v3.0.0`.
+
+公开回核：三份附件匿名下载与已验收产物逐字节一致，下载 App 的严格签名、票据与 Gatekeeper 通过，ZIP 与更新源签名相符。正式 tag 对应上述提交，`releases/latest` 指向 `v3.0.0`。
