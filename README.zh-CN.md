@@ -48,6 +48,16 @@
 2. 打开应用，点击菜单栏 **N** 图标，选择 **设置…**。
 3. 开启需要的功能，点击 **保存全部设置**。
 
+也可以用 [Homebrew](https://brew.sh) 安装（仅 Apple Silicon）：
+
+```sh
+brew tap wivnelo/tap
+brew trust wivnelo/tap
+brew install --cask nivlet
+```
+
+以后升级用 `brew upgrade --cask nivlet`。
+
 窗口管理、Option 直接粘贴和选词翻译需要**辅助功能权限**，截图需要**屏幕录制权限**；浏览器分流需要将 Nivlet 设为**默认浏览器**。无需关闭 Gatekeeper；若系统提示恶意软件或应用已损坏，请停止安装并反馈原文。详见[安装、升级和卸载指南](documentation/INSTALLATION.md)。
 
 ## 隐私

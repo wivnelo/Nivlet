@@ -48,6 +48,16 @@ Turn on only what you need. No coding required.
 2. Open it, click the **N** in the menu bar and choose **Settings…**.
 3. Turn on the tools you need and click **Save All Settings**.
 
+Or install with [Homebrew](https://brew.sh) (Apple Silicon only):
+
+```sh
+brew tap wivnelo/tap
+brew trust wivnelo/tap
+brew install --cask nivlet
+```
+
+Upgrade later with `brew upgrade --cask nivlet`.
+
 Window actions, Option-paste and selection translation need **Accessibility** permission; screenshots need **Screen Recording** permission. Browser routing needs Nivlet set as the **default browser**. Never disable Gatekeeper; if macOS reports malware or damage, stop and report the exact message. See the [installation and upgrade guide](documentation/INSTALLATION.en.md).
 
 ## Privacy
