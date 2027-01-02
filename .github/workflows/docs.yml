@@ -1,0 +1,81 @@
+name: Docs
+
+# Runs for the paths that tests.yml ignores. Also check edits to either workflow.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
+      - .github/workflows/docs.yml
+      - .github/workflows/tests.yml
+  pull_request:
+    paths:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
+      - .github/workflows/docs.yml
+      - .github/workflows/tests.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check documentation path filters
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import shlex
+
+          def filters(file, key):
+              # Both events use indented block lists of single path patterns.
+              blocks = re.findall(rf'^    {key}: *(?:#.*)?\n((?:      .*\n|\n)+)',
+                                  Path(file).read_text(), re.MULTILINE)
+              lists = []
+              for block in blocks:
+                  paths = []
+                  for line in block.splitlines():
+                      if line.strip() and not line.lstrip().startswith('#'):
+                          dash, path = shlex.split(line, comments=True)
+                          if dash != '-':
+                              raise SystemExit(f'{file}: unexpected filter entry {line}')
+                          paths.append(path)
+                  lists.append(paths)
+              if len(lists) != 2 or not lists[0] or lists[0] != lists[1]:
+                  raise SystemExit(f'{file}: expected matching push and pull_request {key}: {lists}')
+              return lists[0]
+
+          docs = '.github/workflows/docs.yml'
+          tests = '.github/workflows/tests.yml'
+          expected = filters(tests, 'paths-ignore') + [docs, tests]
+          actual = filters(docs, 'paths')
+          if actual != expected:
+              raise SystemExit(f'{docs}: expected {expected}, found {actual}')
+          PY
+
+      - name: Version references and privacy scan
+        run: |
+          git config --global user.name wivnelo
+          git config --global user.email 29271004+wivnelo@users.noreply.github.com
+          python3 tests/version_references.py
+          python3 scripts/check-privacy.py --repo .

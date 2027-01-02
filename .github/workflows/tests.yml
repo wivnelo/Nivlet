@@ -1,9 +1,27 @@
 name: Tests
 
+# Documentation-only changes skip the macOS run; docs.yml checks them on Linux.
+# Keep both path lists identical.
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
   pull_request:
+    paths-ignore:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
 
 permissions:
   contents: read
