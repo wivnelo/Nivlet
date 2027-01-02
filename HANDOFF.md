@@ -1,12 +1,12 @@
-# Nivlet 会话交接 · 2026-12-30
+# Nivlet 会话交接 · 2027-01-02
 
-## 当前状态 · 3.0.0 / Build 75
+## 当前状态 · 3.0.1 / Build 76
 
-Swift 原生重写版。后续开发、构建、测试与打包都在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)；本仓库只再更新官网、更新源、版本说明和下载。范围与公开资产见 [BASELINE](BASELINE.md) 和 [3.0.0 版本说明](documentation/RELEASE-v3.0.0.md)。
+Swift 原生重写版。后续开发、构建、测试与打包都在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)；本仓库只再更新官网、更新源、版本说明和下载。范围与公开资产见 [BASELINE](BASELINE.md) 和 [3.0.1 版本说明](documentation/RELEASE-v3.0.1.md)。
 
 - 更新源由 nivlet-swift 的 `scripts/update-feed.py` 生成并签名，再提交到这里的 `docs/appcast.xml`。
 - 停止推送某个版本时，把 `docs/appcast.xml` 恢复为上一版；已升级的 Mac 不会自动降级，需发布更高 Build 的修复版。
-- 本仓库的 `VERSION`、测试和构建脚本对应 2.x，不用于 3.0.0。
+- 本仓库的 `VERSION`、测试和构建脚本对应 2.x，不用于 3.x。
 
 ## 历史 · 2.1.3 / Build 70
 

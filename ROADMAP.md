@@ -2,7 +2,7 @@
 
 # Nivlet 开发计划
 
-当前正式基准为 3.0.0 / Build 75（Swift 原生重写，源码在 [nivlet-swift](https://github.com/wivnelo/nivlet-swift)），仅 Apple Silicon；历史发行保留。以下仍是后续建议，不代表本次实现或新增授权。
+当前正式基准为 3.0.1 / Build 76（Swift 原生重写，源码在 [nivlet-swift](https://github.com/wivnelo/nivlet-swift)），仅 Apple Silicon；历史发行保留。以下仍是后续建议，不代表本次实现或新增授权。
 
 ## 待办 P0：阻塞问题
 

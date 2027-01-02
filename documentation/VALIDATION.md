@@ -1,4 +1,10 @@
-# 当前验收：3.0.0 / Build 75
+# 当前验收：3.0.1 / Build 76
+
+产品提交 `44ce67f`。`scripts/test-all.sh` 11 项与 GitHub CI 通过。App 与 DMG 已签名、公证、附加票据并通过 Gatekeeper，仅 arm64。单台 Apple Silicon Mac（macOS 27.3）上直接替换 Build 75：设置、剪贴板历史、权限、登录项和 http / https 默认应用不变；用系统组件按同样条件重建默认浏览器菜单，Nivlet 列出并为当前选中项。
+
+未覆盖：系统设置的实际界面、应用内升级到 Build 76，以及 3.0.0 未覆盖的各项。
+
+## 历史验收：3.0.0 / Build 75
 
 源码与测试在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)，产品提交 `359cbef`。核心逻辑、设置页、更新检查、应用运行测试与隐私扫描通过，GitHub CI 通过。App 与 DMG 已签名、公证、附加票据并通过 Gatekeeper，仅 arm64。单台 Apple Silicon Mac（macOS 27.3）上，2.1.3 → 3.0.0 候选 Build 71 的应用内升级保留了设置、剪贴板历史和权限；Build 75 随后直接替换安装，设置、历史、权限、默认浏览器和登录项不变。
 

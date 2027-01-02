@@ -1,9 +1,11 @@
 # 已知问题与观察项
 
-更新：2026-12-30。当前正式版见 [BASELINE](../BASELINE.md)，仅 arm64；[1.0.8 / Build 55](https://github.com/wivnelo/Nivlet/releases/tag/v1.0.8) 是最后 Intel 版，历史下载保留。
+更新：2027-01-02。当前正式版见 [BASELINE](../BASELINE.md)，仅 arm64；[1.0.8 / Build 55](https://github.com/wivnelo/Nivlet/releases/tag/v1.0.8) 是最后 Intel 版，历史下载保留。
 
 ## 当前验证边界
 
+- 3.0.1 / Build 76 在同一台 Mac（macOS 27.3）上直接替换 Build 75，应用内升级到 Build 76 未实测；默认浏览器列表用系统组件重建菜单确认，未在系统设置界面里核对。
+- 3.0.0 的系统默认浏览器列表不显示 Nivlet，3.0.1 已修复。仍用 3.0.0 时不要在该列表里选择浏览器，否则可能取消 Nivlet 的接管。
 - 3.0.0 / Build 75 只在单台 Apple Silicon Mac（macOS 27.3）上实测。应用内升级测的是 2.1.3 → 3.0.0 候选 Build 71；Build 75 是直接替换安装。iPhone / iPad 真机接力、多显示器截图和其他系统版本未实测。以下各条是 2.x 的记录。
 - 2.1.3 / Build 70 的截图退出与二维码“复制并关闭”由浮层自测与面板渲染验证，只在单台 Apple Silicon Mac（macOS 27.2、单显示器）上运行；多显示器下的外部单击未实测。
 - 截图识别：常驻截图助手长时间运行后，系统文字识别可能失效（2026-11-20 报告，约 9 小时后出现）。2.1.2 起失败会自动在新进程中重试，并在日志中记录 `Nivlet capture recognition error`；根因未查明，二维码识别尚未加同样的重试。
