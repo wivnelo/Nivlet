@@ -1,0 +1,46 @@
+name: Docs
+
+# Runs for the paths that tests.yml ignores. Keep both lists identical.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
+      - .github/workflows/docs.yml
+  pull_request:
+    paths:
+      - 'README*.md'
+      - BASELINE.md
+      - HANDOFF.md
+      - ROADMAP.md
+      - 'docs/**'
+      - 'documentation/**'
+      - 'release-notes/**'
+      - .github/workflows/docs.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version references and privacy scan
+        run: |
+          git config --global user.name wivnelo
+          git config --global user.email 29271004+wivnelo@users.noreply.github.com
+          python3 tests/version_references.py
+          python3 scripts/check-privacy.py --repo .
