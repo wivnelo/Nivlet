@@ -1,12 +1,14 @@
 # Nivlet 当前基准
 
-更新日期：2026-12-30。
+更新日期：2027-01-02。
 
-当前正式版本为 [3.0.0 / Build 75](https://github.com/wivnelo/Nivlet/releases/tag/v3.0.0)，macOS 13+、Apple Silicon（arm64）。3.0.0 用 Swift 原生重写，不再内置 Hammerspoon 与 Lua，功能与设置以 2.1.3 为准；源码在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)，产品提交 `359cbef`。Bundle ID、设置键、剪贴板历史目录、更新源地址和更新签名密钥不变，可从 2.1.3 直接升级。
+当前正式版本为 [3.0.1 / Build 76](https://github.com/wivnelo/Nivlet/releases/tag/v3.0.1)，macOS 13+、Apple Silicon（arm64），产品提交 `44ce67f`。它在 3.0.0 上声明并支持打开 XHTML，让 Nivlet 出现在系统的默认浏览器列表里，见 [3.0.1 版本说明](documentation/RELEASE-v3.0.1.md)。
+
+上一版为 [3.0.0 / Build 75](https://github.com/wivnelo/Nivlet/releases/tag/v3.0.0)。3.0.0 用 Swift 原生重写，不再内置 Hammerspoon 与 Lua，功能与设置以 2.1.3 为准；源码在 [wivnelo/nivlet-swift](https://github.com/wivnelo/nivlet-swift)，产品提交 `359cbef`。Bundle ID、设置键、剪贴板历史目录、更新源地址和更新签名密钥不变，可从 2.1.3 直接升级。
 
 后续开发在 nivlet-swift 进行。本仓库保留 2.x 源码（`VERSION` 仍为 2.1.3）、官网、更新源 `docs/appcast.xml` 和各版本下载。验证结果与未测试边界见 [3.0.0 版本说明](documentation/RELEASE-v3.0.0.md)。
 
-上一版为 [2.1.3 / Build 70](https://github.com/wivnelo/Nivlet/releases/tag/v2.1.3)，macOS 13+、Apple Silicon（arm64）。产品源码 `7c226c9e8bfb2f2359db129c0cb02d3040b11975`；发行 tag 在该提交上增加公开说明，不把文档变动计为产品差异。
+最后的 2.x 版为 [2.1.3 / Build 70](https://github.com/wivnelo/Nivlet/releases/tag/v2.1.3)，macOS 13+、Apple Silicon（arm64）。产品源码 `7c226c9e8bfb2f2359db129c0cb02d3040b11975`；发行 tag 在该提交上增加公开说明，不把文档变动计为产品差异。
 
 2.1.3 为截图交互补丁版，不新增功能：二维码结果新增“复制并关闭”（回车复制第一条并关闭），网址的“打开链接”移到左侧；单击选框外部退出截图（识别面板打开时也一样），拖动仍重新框选，编辑标注文字时只结束输入；工具栏、属性栏与识别面板的空白处不再让点击穿透。包含 2.1.2 的文字识别重试。设置项、配置格式与权限不变。ZIP 8.20 MB、DMG 9.37 MB。
 
