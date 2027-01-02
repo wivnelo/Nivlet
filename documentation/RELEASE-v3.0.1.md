@@ -44,3 +44,7 @@ The System Settings window itself, an in-app update to Build 76, other Mac/macOS
 ZIP: 1,298,262 bytes; DMG: 1,928,601 bytes.
 
 [Release](https://github.com/wivnelo/Nivlet/releases/tag/v3.0.1) · [Installation](INSTALLATION.en.md) · [使用指南](USAGE.md)
+
+Public verification: `v3.0.1` resolves to `1403c177a3898c04c0fc70a5df1795d09e09bf09`. All three public attachments were downloaded anonymously and match the accepted artifacts byte for byte; the downloaded app passes strict signing, stapling and Gatekeeper checks, and the ZIP matches the update feed signature. `releases/latest` points to `v3.0.1`.
+
+公开回核：三份附件匿名下载与已验收产物逐字节一致，下载 App 的严格签名、票据与 Gatekeeper 通过，ZIP 与更新源签名相符。正式 tag 对应上述提交，`releases/latest` 指向 `v3.0.1`。
